@@ -1,48 +1,46 @@
 ---
 title: "Mid-course Reflection (SR #2)"
-author: "Your name"
+author: "Jay Kim"
 date: 2026-02-06
+format: pdf
 ---
 
-::: {.callout-note}
-*For the full assignment description and grading specifications, please see the course website: <https://eds-240-data-viz.github.io/course-materials/assignments/SR2-midcourse.html>*
+::: callout-note
+*For the full assignment description and grading specifications, please see the course website: <https://eds-240-data-viz.github.io/course-materials/assignments/SR2.html>*
 :::
 
 ## Reflect on your progress
 
-  - [ ] **1. How have you progressed towards your learning goals for this course?**
-    
-    Your answer here
-    
-  - [ ] **2. What skills are you proud of developing?**
-    
-    Your answer here
-    
-  - [ ] **3. If you've needed help, how have you sought it out? If you haven't sought out help, why not?** 
-        
-    Your answer here
-    
-  - [ ] **4. Looking forward, how have your learning goals changed? Have they stayed the same?** 
-        
-    Your answer here
-    
-  - [ ] **5. What topics have excited you the most (so far)? Have you spent time or efforts outside of class and / or the assignments diving deeper into any of these topics? If yes, what did you learn?** 
-        
-    Your answer here
+-   [x] **1. How have you progressed towards your learning goals for this course?**
+
+    Yes! I feel like I’ve made good progress toward my learning goals. I only wish we had been able to learn some of these concepts earlier, before last quarter’s classes, because they would have been really helpful.
+
+-   [x] **2. What skills are you proud of developing?**
+
+    I’m especially proud of improving my use of color, learning what is appropriate for different types of visualizations, and discovering resources I can continue using. These are skills I know I’ll rely on often as a data scientist.
+
+-   [x] **3. If you've needed help, how have you sought it out? If you haven't sought out help, why not?**
+
+    I usually ask a lot of questions in class (sometimes I worry it might be too many), and I’ve also been able to attend Anne’s office hours more regularly now that I don’t have extra classes outside of EDS. Anne’s perspective has been extremely helpful, and Sam’s answers have been very useful as well.
+
+-   [x] **4. Looking forward, how have your learning goals changed? Have they stayed the same?**
+
+    My learning goals have mostly stayed the same. However, I don’t think I’m quite ready yet to recreate everything in Python on my own. Hopefully, with more time and practice, I’ll get there.
+
+-   [x] **5. What topics have excited you the most (so far)? Have you spent time or efforts outside of class and / or the assignments diving deeper into any of these topics? If yes, what did you learn?**
+
+    Color! Is! So! Fun! Color really has been the most exciting topic for me so far. I’ve also really enjoyed looking at data visualizations outside of class, and it’s been a fun exercise to see how creative and imaginative visualization design can be.
 
 ## (Optional) Share any feedback you might have about the class
-    
-  - [ ] **1. How would you change the structure of this course, if at all? If you wouldn't, what in particular about the structure has been working well for you?** 
-        
-    Your answer here
-    
-  - [ ] **2. Is there anything about this course that you are really enjoying? Anything that isn't working for you?** 
-        
-    Your answer here
-    
-  - [ ] **3. What else would you like me to know about your experience in the course thus far?** 
-        
-    Your answer here
 
+-   [x] **1. How would you change the structure of this course, if at all? If you wouldn't, what in particular about the structure has been working well for you?**
 
-    
+    I honestly wouldn’t change a single thing about this course. Data visualization is the class I look forward to most each week. Following along during lectures and working with my classmates has been really fun, and I sometimes even wish we had more exercises than we already do.
+
+-   [x] **2. Is there anything about this course that you are really enjoying? Anything that isn't working for you?**
+
+    I’ve been enjoying almost everything about the course. The only small issue is that filling out the AI form for every assignment can feel a bit repetitive. Other than that, I don’t have any major concerns. The lectures have been great, though it might be helpful to spend a little more time on coding, since some parts move quickly.
+
+-   [x] **3. What else would you like me to know about your experience in the course thus far?**
+
+    Thank you for designing the class in a way that makes it genuinely enjoyable every week. I’m usually chronically stressed, but this is one of the few classes that hasn’t felt stressful at all. I honestly wish we could have a course like this year-round.
